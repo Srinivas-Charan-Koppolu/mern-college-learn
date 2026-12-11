@@ -1,0 +1,67 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #212529;
+}
+
+.navbar-brand {
+    letter-spacing: 0.5px;
+}
+
+.nav-link.active {
+    color: #ffffff !important;
+    border-bottom: 2px solid #ffc107;
+}
+
+.container-fluid {
+    max-width: 1600px;
+    margin: auto;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+.dashboard-card {
+    transition: transform 0.2s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+}
+
+.form-control,
+.form-select {
+    border-radius: 6px;
+}
+
+.btn {
+    border-radius: 6px;
+}
+
+.table th {
+    white-space: nowrap;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.progress {
+    height: 8px;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .navbar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .navbar-nav .nav-link {
+        padding-right: 10px;
+    }
+}
